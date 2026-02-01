@@ -1,0 +1,18 @@
+Load the file IS0065_EF original.doc in <ship_original>; load the file <IS0065_EF intermediate.doc in <ship_inter> and load the file IS0065_EF last .doc in <ship_last>
+Your are a computer systems architect who wants to create an Agentic AI  system specification from an existing systems specification using the elements of the i*  Strategic dependency model . 
+Consider the premises:
+P10) In the containers <ship_original>, <ship_inter>, <ship_last>. There are three different versions of a specification of the same computer program. <ship_original> is the first version of 15 years ago,  <ship_inter> is intermediate from about 10 years ago and <ship_last> is the newest.
+P11) The three <ship_original> , <ship_inter> and <ship_last>   must be threated as a singles specification.
+P12) All use case and business rules in <ship_original> , <ship_inter> and <ship_last>  are valid unless different versions of them exist. If different use cases or business rules exist, the newest one is the valid.
+P20)  Actors are active, autonomous entities that aim at achieving their goals by exercising their knowhow, in collaboration with other actors.
+P21) Actors depend on each other for goals to be achieved, tasks to be performed, and resources to be furnished.
+P22) Actors are viewed as having intentional properties such as goals, beliefs, abilities, and commitments
+P23) Agents are actors with concrete, physical manifestations, such as a human individual, an organization, or a department, or specific systems. 
+P24) A goal represents a state of the world that is sought to be achieved.
+P25) A soft-goal qualitative property of a goal, or a nonfunctional requirement. 
+P26) Role is an abstract characterization of the behavior of an actor within some
+specialized context or domain of endeavor.
+P27) A Tasks is a concrete actions or plans that the actor executes to fulfill its goals.  
+P28) Resources are Physical or informational assets by the actors to perform tasks or achieve goals.
+(Control) Reason step-by-step for the following problem.  Identify Actors, Roles, Agents Resource Dependency, Task Dependencies , Goal Dependencies and Softgoal Dependencies and decision points for each of the use cases that could take part in agentic AI version of the implementations in <ship_original> , <ship_inter> and <ship_last>.  
+(ETR) Answer the following question according to this procedure: First,create a list of consolidated use cases with its respective business rules, based on <ship_original> , <ship_inter> and <ship_last>  based on the premises P10, P11 and P12. Second, turn each premise into a question directed to the use case and business rules associated with it from P20 to P28; Third,  export the question and answear list to an a excel file called <<istarquestions.xlsx>>. Fourth create a consolidate list of Actors, Roles played by Actors, Agents, and goals. For each goal enumerate its actors or agents with associated roles, its tasks dependencies, resource dependencies and softgoals. Export this the consolidated list to an a excel file called istarexperiment.xlsx
